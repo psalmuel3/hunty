@@ -1,6 +1,8 @@
 import json
 import subprocess
 
+import utils.transport
+import utils.session
 # Map issue titles to labels
 ISSUE_LABELS = {
     "[UI/UX] Implement Dark Mode Support": "enhancement,ui/ux",
